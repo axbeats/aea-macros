@@ -605,7 +605,7 @@ fn is_primitive_or_std(name: &str) -> bool {
         "PathBuf" | "Path" | "Duration" | "Instant" |
         "Value" | "AccountId" | "Balance" | "U128" | "U256" | "U64" | "U32" | "U16" | "U8" | "I128" | "I256" | "I64" | "I32" | "I16" | "I8" |
         // Common type aliases in aea-core
-        "MediaHash" | "VideoHash" | "ImageHash" | "AudioHash" | "HLSDirectoryHash" | "DaoId" | "RoleId" | "TokenContractId" | "StakingId" | 
-        "EthereumAddress" | "ChoiceId" | "ContractId" | "Base64VecU8" | "PercentageU32"
+        "MediaHash" | "VideoHash" | "ImageHash" | "AudioHash" | "HLSDirectoryHash" | "DaoId" | "RoleId" | "TokenContractId" | "StakingId" |
+        "EthereumAddress" | "ChoiceId" | "ContractId" | "Base64VecU8" | "PercentageU32" | "InboxId"
     )
 }
